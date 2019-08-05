@@ -2,6 +2,8 @@ X Plus doesn't share any user data or device information with anyone. It uses Te
 
 
 
+
+
 ## Privacy Policy
 
 Bright Head built the X Plus app as an Open Source app. This SERVICE is provided by Bright Head at no cost and is intended for use as is.
