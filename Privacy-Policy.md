@@ -1,7 +1,7 @@
 **X Plus doesn't share any user data or device information with anyone. It uses Telegram API so in order to know more details about it please check [Telegram Privacy Policy](https://telegram.org/privacy)**
 
 
- **Privacy Policy**
+ **More description**
 
 Bright Head built the X Plus app as an Open Source app. This SERVICE is provided by Bright Head at no cost and is intended for use as is.
 
